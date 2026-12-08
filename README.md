@@ -52,10 +52,6 @@ A pasta com as imagens do evento está em [fotos/](./fotos).
 
 Algumas imagens do evento:
 
-![Mosaico do evento](./fotos/mosaico2.png)
-
-![Montagem com IA e Azure](./fotos/montagem-gpt.png)
-
 ### Arquivos disponíveis
 
 - [fotos/1776565460859.jpg](./fotos/1776565460859.jpg)
